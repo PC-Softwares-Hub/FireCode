@@ -2,6 +2,6 @@
   "version": "1.2",
   "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v1.2/Firecode-1.2-win-x64.zip",
   "sha256": "61826d345593943351801117d986fb4f4f83e27744a3abe56f8714a616a6af7f",
-  "releaseNotes": "Firecode 1.2: fixed Auto JB catalog, single-instance focus and relaunch, faster WARP startup with saved-profile fallback, reliable auto-rotate recovery, and disabled the legacy updater.",
-  "signature": "2INcGMlfEhPG2UDn0noKZXH1nd/VAEA872MgR2qqsH+mvmQWV2gyaeybawu+5yX4PPTmrszsgOp0hibFztE7Cg=="
+  "releaseNotes": "",
+  "signature": "V9ilp6skbUG2UtzeHMVlCuJRqkd+N+W8r0SmuYPuoSMtI1LNpkP1rJ7nsrAtCxfnh2PdS3+4NVikTmAiOetTBQ=="
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
-  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v1.0/Firecode-1.0-win-x64.zip",
-  "sha256": "5629db2c04bdd032744354719acb607da6bf8d286d1b64710715c4c2a7d4ec10",
-  "releaseNotes": "Firecode 1.0: mandatory signed updater, legacy data migration, and WARP/MASQUE auto-rotation fixes.",
-  "signature": "66sJlaTtFjS2nAesqPwvSwZ4JD16wQa5nhGRSEvc3WCPaOm7tnQ1bCXHSbFhvo5Xy/tnVCbkQQqDI3G+6koBDw=="
+  "version": "1.2",
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v1.2/Firecode-1.2-win-x64.zip",
+  "sha256": "61826d345593943351801117d986fb4f4f83e27744a3abe56f8714a616a6af7f",
+  "releaseNotes": "Firecode 1.2: fixed Auto JB catalog, single-instance focus and relaunch, faster WARP startup with saved-profile fallback, reliable auto-rotate recovery, and disabled the legacy updater.",
+  "signature": "2INcGMlfEhPG2UDn0noKZXH1nd/VAEA872MgR2qqsH+mvmQWV2gyaeybawu+5yX4PPTmrszsgOp0hibFztE7Cg=="
 }

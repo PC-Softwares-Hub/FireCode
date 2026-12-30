@@ -1,7 +1,7 @@
 {
-  "version": "2.2",
-  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v2.2/Firecode-2.2-win-x64.zip",
-  "sha256": "0ed94ca8825a4b44b96c4af56d3cfe5a8e867bf4ee0f79711d05152370c3d7fc",
-  "releaseNotes": "",
-  "signature": "abgnsV44VyBDaYeGJpvwB7jmkFVpaRqr5RRCCgAG+AWHPb7gOKlWqPE4DbGp4/sRFsht87+H0AnQF4E18voBCQ=="
+  "version": "2.3",
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v2.3/Firecode-2.3-win-x64.zip",
+  "sha256": "c0856c4b1a72162e3fe881bb80678d6afb9add37669ae4560ba566d749ed96d6",
+  "releaseNotes": "Firecode 2.3: restores all existing chats, trims unused bundled packages/locales, and disables forced GitHub auto-updates.",
+  "signature": "jX9ecgSa3g7uX/Go86zmEYeFeGRzqN/SGjGa46AYppjAxPwG5ApWo+L98NFmF+NyjS6nX1etSbwdHOMEwhd3CA=="
 }

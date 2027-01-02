@@ -1,7 +1,7 @@
 {
-  "version": "2.4",
-  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v2.4/Firecode-2.4-win-x64.zip",
-  "sha256": "b6733d995cc62148fe1803e366c5e77b5505140766d889abdcf2729fa3d58fd2",
-  "releaseNotes": "Firecode 2.4: updates auth endpoint to DuskX and throttles focus/resume auth checks.",
-  "signature": "e0JRKo1A2723Negpm7K20X3hS3zYjQspvpKg5tB+mP6Yx1xOKFqeaSIqUOAbVUgQvtcPwAyjF/qwW4Nr7Qp4AQ=="
+  "version": "2.5",
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireCode/releases/download/v2.5/Firecode-2.5-win-x64.zip",
+  "sha256": "9ff12026a56c4464e2fe1dba31f956e2934701adc653ec0656d2e5ed5ff80643",
+  "releaseNotes": "Firecode 2.5: Auth v1.1, DuskX endpoint, focus/resume rate-limit guard, and mandatory updates.",
+  "signature": "BFT6Uorw2/YhvBFGyAA5CACZCyaHIMy/rs6VcKZEjUbAfxcgFfo2J0o7sKtaEE7xVfwAJbnXIuIBu/fQmqozAA=="
 }
